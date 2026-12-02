@@ -28,12 +28,12 @@
   "dependencies": {
     "@untile/eslint-config-react": "^3.1.1",
     "@untile/eslint-config-typescript": "^3.1.1",
-    "typescript-eslint": "^8.46.2"
+    "typescript-eslint": "^8.74.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.2.2",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
     "eslint": "^9.38.0",
     "jest": "^30.2.0",
     "react": "^19.2.0",
