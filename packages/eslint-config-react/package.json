@@ -26,8 +26,8 @@
     "test:watch": "jest --watch --notify"
   },
   "dependencies": {
-    "@babel/eslint-parser": "^7.28.5",
-    "@babel/preset-react": "^7.28.5",
+    "@babel/eslint-parser": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
     "@untile/eslint-config": "^3.1.1",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.0.0"
